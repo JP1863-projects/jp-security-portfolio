@@ -1,6 +1,12 @@
 # ChatGPT Story Lab: video and channel production guide
 
-Status: Original website lessons and five silent captioned MP4 episodes prepared. The MP4s are 20-second storyboards with designed title cards; human narration and recorded ChatGPT screen demonstrations remain future production steps. The referenced TikTok profile could not be inspected in this session, so no specific creator video is represented here as reviewed or recreated. Obtain individual public video links or uploaded source clips before mapping any episode to that page. Do not copy the creator's footage, narration, exact script, or branding without permission.
+Status: Original website lessons and five silent captioned MP4 episodes prepared. The MP4s are 20-second storyboards with designed title cards; human narration and recorded ChatGPT screen demonstrations remain future production steps. The public @aquarianman1 profile was reviewed in TikTok on November 29, 2026. Its ChatGPT examples are largely photo carousel posts, with a few ordinary videos. The five episodes below are original, topic-level adaptations of its practical hook and saveable-prompt format; they do not reproduce any individual post's artwork, wording, footage, audio, or full prompt list. Do not copy the creator's footage, narration, exact script, or branding without permission.
+
+## Reference observations and original adaptation
+
+The profile has pinned carousels about lesser-known AI tools and making AI writing more natural. Its recent ChatGPT posts address clearer photo-edit instructions, critical feedback on assumptions, concise prompts, and prompt collections. Many open with a practical problem, present a short set of actionable cards, and finish by inviting the viewer to save or answer. The website course adapts that teaching rhythm into an evidence-checking story rather than republishing its lists. At review time, TikTok showed the account as Aquarian Man (@aquarianman1); post counts and engagement will change.
+
+Suggested next original carousel track for a broader audience: (1) make a rough email sound like you, (2) preserve what matters in a photo edit, (3) ask AI to critique a plan, (4) compare AI tools for a task. Pair each card set with a hands-on prompt and an independent check. Avoid calling arbitrary prompt prefixes official ChatGPT commands.
 
 ## Series concept
 
@@ -57,4 +63,4 @@ Start with the five episodes above. Pin the first episode and a short “How the
 
 ## Source review checklist
 
-For each supplied reference video record its public URL, date, length, visual structure, teaching point, and what is independently verifiable. Adapt only the general teaching technique into an original script. If embedding the creator's content on the site, use TikTok's official embed mechanism and label the source clearly; embedding is different from creating an original lesson.
+For each future reference post record its public URL, date, length or card count, visual structure, teaching point, and what is independently verifiable. Adapt only the general teaching technique into an original script. If embedding the creator's content on the site, use TikTok's official embed mechanism and label the source clearly; embedding is different from creating an original lesson.
