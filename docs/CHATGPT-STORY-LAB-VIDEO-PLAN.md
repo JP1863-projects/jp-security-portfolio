@@ -1,6 +1,6 @@
 # ChatGPT Story Lab: video and channel production guide
 
-Status: Original website lessons and five video treatments prepared. The referenced TikTok profile could not be inspected in this session, so no specific creator video is represented here as reviewed or recreated. Obtain individual public video links or uploaded source clips before mapping any episode to that page. Do not copy the creator's footage, narration, exact script, or branding without permission.
+Status: Original website lessons and five silent captioned MP4 episodes prepared. The MP4s are 20-second storyboards with designed title cards; human narration and recorded ChatGPT screen demonstrations remain future production steps. The referenced TikTok profile could not be inspected in this session, so no specific creator video is represented here as reviewed or recreated. Obtain individual public video links or uploaded source clips before mapping any episode to that page. Do not copy the creator's footage, narration, exact script, or branding without permission.
 
 ## Series concept
 
@@ -47,7 +47,7 @@ Status: Original website lessons and five video treatments prepared. The referen
 
 ## Website video integration
 
-Record each episode from the corresponding script. Export MP4 H.264/AAC, 1080 × 1920, with an SRT caption file and a cover image. Replace each chapter’s “Video script and shot plan” panel with a locally hosted `<video controls playsinline preload="metadata" poster="…">` after the reviewed files are available. Keep a text transcript and the interactive lesson alongside the video.
+Five captioned H.264 MP4s are embedded in the chapters and exported at 1080 × 1920, 24 fps, 20 seconds each. They have no narration or audio track. The original scripts remain in the production-notes panels. For a later spoken version, record human narration, export an SRT caption file and cover image, and review each finished file before publishing to TikTok.
 
 ## New TikTok channel setup
 
